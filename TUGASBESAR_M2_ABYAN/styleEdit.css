@@ -1,0 +1,16 @@
+
+
+
+
+body { font-family: Verdana; margin: 30px; background-color: #f9f9f9; }
+.container { max-width: 500px; margin: 0 auto; background: #51eefe; padding: 50px; border-radius: 5px;}
+.form-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; font-weight: bold; color: #555;}
+input[type="text"], input[type="number"], select { width: 100%; padding: 10px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+
+.btn-back { display: inline-block; color: #0056b3; font-weight: bold; font-size: 13px;}
+.button-group { display: flex; gap: 10px; margin-top: 20px; }
+.btn-update { background-color: #ffc54a; color: black; padding: 12px; border: none; border-radius: 4px; cursor: pointer; flex: 1; font-size: 16px; font-weight: bold;}
+.btn-update:hover { background-color: #e0a800c4; }
+.btn-delete-large { background-color: #dc4141; color: white; padding: 12px; text-decoration: none; border-radius: 4px; flex: 1; text-align: center; font-size: 16px; font-weight: bold; }
+.btn-delete-large:hover { background-color: #c82333ec;}
